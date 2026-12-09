@@ -2,6 +2,12 @@
 All notable changes to this project will be documented in this file.
 `BlueConicClient` adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [5.3.2] 2026-12-09
+
+### Fixed
+ - Fixed issue where the Recommendations Dialogue ignored the metadata filters of a recommendation rule (such as publication date before/after/between, contains, does not contain, must (not) be empty), so recommendations could include items outside the configured filters. Metadata filters are now sent the same way as on web. Filters whose values come from the metadata of the current web page are not applicable in an app and are skipped.
+ - Fixed issue where a metadata filter that takes its values from a profile property stored as a list was not preloaded and not applied.
+ 
 ## [5.3.1] 2026-11-20
 
 ### Fixed

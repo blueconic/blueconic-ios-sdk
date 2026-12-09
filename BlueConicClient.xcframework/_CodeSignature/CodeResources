@@ -6,11 +6,11 @@
 	<dict>
 		<key>ios-arm64/BlueConicClient.framework/BlueConicClient</key>
 		<data>
-		LYiU5yue0Dt7F103yEUY9idZmOw=
+		4TekZkMLJOGV6NR4VAeKgv3BVHI=
 		</data>
 		<key>ios-arm64/BlueConicClient.framework/BlueConicClient.podspec</key>
 		<data>
-		qdUtsgm8eTWetNs50cwHi1qW8eg=
+		MxvXwo+MBnDY5ImdMBvODJ7VBqA=
 		</data>
 		<key>ios-arm64/BlueConicClient.framework/Headers/BlueConicClient-Swift.h</key>
 		<data>
@@ -18,7 +18,7 @@
 		</data>
 		<key>ios-arm64/BlueConicClient.framework/Info.plist</key>
 		<data>
-		sZ4IyhAlhOTMriWZnNc/MdtRi5E=
+		ctgHXHDCZIzFP0P9oVB6AYg06Ak=
 		</data>
 		<key>ios-arm64/BlueConicClient.framework/LICENSE</key>
 		<data>
@@ -70,11 +70,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlueConicClient.framework/BlueConicClient</key>
 		<data>
-		pGiVr/Sw1lnuLwXklueHWZRxbAw=
+		W2DMHhQ0SlNlpWhVe5DYc7tgzdk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlueConicClient.framework/BlueConicClient.podspec</key>
 		<data>
-		qdUtsgm8eTWetNs50cwHi1qW8eg=
+		MxvXwo+MBnDY5ImdMBvODJ7VBqA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlueConicClient.framework/Headers/BlueConicClient-Swift.h</key>
 		<data>
@@ -82,7 +82,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlueConicClient.framework/Info.plist</key>
 		<data>
-		8uuSxdxg5MLsIFY4I3FMzmbx3rQ=
+		hH0dBeeUmp6MIiqhi70ZfEfKDbo=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlueConicClient.framework/LICENSE</key>
 		<data>
@@ -130,7 +130,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlueConicClient.framework/_CodeSignature/CodeResources</key>
 		<data>
-		uxYji42P87yUhHaEsdDKdAbSy3k=
+		aOEvvHAnN/HTsPoADpzES+SsXo0=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BlueConicClient.framework/close.png</key>
 		<data>
@@ -154,11 +154,11 @@
 		</data>
 		<key>tvos-arm64/BlueConicClient.framework/BlueConicClient</key>
 		<data>
-		1UrlKIYj4u3sMfriyYgwJPXmd9k=
+		YaKy0/Is34R9ndabp85aLwwlK4Y=
 		</data>
 		<key>tvos-arm64/BlueConicClient.framework/BlueConicClient.podspec</key>
 		<data>
-		qdUtsgm8eTWetNs50cwHi1qW8eg=
+		MxvXwo+MBnDY5ImdMBvODJ7VBqA=
 		</data>
 		<key>tvos-arm64/BlueConicClient.framework/Headers/BlueConicClient-Swift.h</key>
 		<data>
@@ -166,7 +166,7 @@
 		</data>
 		<key>tvos-arm64/BlueConicClient.framework/Info.plist</key>
 		<data>
-		zlLoOTRo5kUlbopE6D5wJB4vJw4=
+		lP4zO0lXNGSeyKah81QUuxU1p3U=
 		</data>
 		<key>tvos-arm64/BlueConicClient.framework/LICENSE</key>
 		<data>
@@ -218,11 +218,11 @@
 		</data>
 		<key>tvos-arm64_x86_64-simulator/BlueConicClient.framework/BlueConicClient</key>
 		<data>
-		fewfFUme21iJfyLGLElyEu3xSlE=
+		WbYxqgaVN/WM735DEFeJuqlvz5g=
 		</data>
 		<key>tvos-arm64_x86_64-simulator/BlueConicClient.framework/BlueConicClient.podspec</key>
 		<data>
-		qdUtsgm8eTWetNs50cwHi1qW8eg=
+		MxvXwo+MBnDY5ImdMBvODJ7VBqA=
 		</data>
 		<key>tvos-arm64_x86_64-simulator/BlueConicClient.framework/Headers/BlueConicClient-Swift.h</key>
 		<data>
@@ -230,7 +230,7 @@
 		</data>
 		<key>tvos-arm64_x86_64-simulator/BlueConicClient.framework/Info.plist</key>
 		<data>
-		VnmRwW0i0V3uvv2mzrj6AX3uW9w=
+		GFl12bMXC5sTAj2pDuFDRBpqXL0=
 		</data>
 		<key>tvos-arm64_x86_64-simulator/BlueConicClient.framework/LICENSE</key>
 		<data>
@@ -278,7 +278,7 @@
 		</data>
 		<key>tvos-arm64_x86_64-simulator/BlueConicClient.framework/_CodeSignature/CodeResources</key>
 		<data>
-		LN9eyxJaNNZTIWsS5q08VbygfpU=
+		wmS73JY3mFr5ZBtk6YHn7HBvI8Y=
 		</data>
 		<key>tvos-arm64_x86_64-simulator/BlueConicClient.framework/close.png</key>
 		<data>
@@ -307,14 +307,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			evuZEPTA/nRtOkyyzbUUxa3BUv6SATq96CVluwGND3c=
+			+9ESrbqmXbzUXfxmSO1JsQJ179ODgi3unjXp9gZ9r18=
 			</data>
 		</dict>
 		<key>ios-arm64/BlueConicClient.framework/BlueConicClient.podspec</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			82QY+LgQnwUB8a5Eze0vLrIA/gZgei1bQ4sPXiPJhNc=
+			AFjStqO4g/+G7W5KzFKXqLqNYnnC3HDWCHiCwdm+DWg=
 			</data>
 		</dict>
 		<key>ios-arm64/BlueConicClient.framework/Headers/BlueConicClient-Swift.h</key>
@@ -328,7 +328,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			CFWga+dXU0HrNQo/rnYpyK265k3XvRSLPE8fNGRHLrk=
+			71BTX9mmzdm+XJbJIX5JLHI/DpVg9weUE3ZYQEfobGY=
 			</data>
 		</dict>
 		<key>ios-arm64/BlueConicClient.framework/LICENSE</key>
@@ -419,14 +419,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			pEdborwQkcLw0twdUPK0fSkbygQcmaY7LYyu2fCdy+E=
+			585w0pv/82cThuP5+oxGydxlYxwioAfbsM/0DNXReys=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlueConicClient.framework/BlueConicClient.podspec</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			82QY+LgQnwUB8a5Eze0vLrIA/gZgei1bQ4sPXiPJhNc=
+			AFjStqO4g/+G7W5KzFKXqLqNYnnC3HDWCHiCwdm+DWg=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlueConicClient.framework/Headers/BlueConicClient-Swift.h</key>
@@ -440,7 +440,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			hTMb8Sz2FviPrjFsOK9qE1wo+odUsvDNNNc6I/uJ3Ds=
+			4jTmBPyfXMqpqk3ySwU3iRVLo1giZQJkJs7pzjcTBoc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlueConicClient.framework/LICENSE</key>
@@ -524,7 +524,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			62hN4DoYKmGtYTVVDO8b0cg1fqAwTKCoJTPN/dTK9mc=
+			2mSvuMpiq+oizkha6VxH8kSkpOml1grzXYzM2cV1xRc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BlueConicClient.framework/close.png</key>
@@ -566,14 +566,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			lcvaQ9XoVxmpkbuT+AeBgo/W5Es72l//cDIGrxyGqAI=
+			5O2ZBEFgjTOS8nQyvqlWR/8H9rB/ET35wkiQLAWOj8w=
 			</data>
 		</dict>
 		<key>tvos-arm64/BlueConicClient.framework/BlueConicClient.podspec</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			82QY+LgQnwUB8a5Eze0vLrIA/gZgei1bQ4sPXiPJhNc=
+			AFjStqO4g/+G7W5KzFKXqLqNYnnC3HDWCHiCwdm+DWg=
 			</data>
 		</dict>
 		<key>tvos-arm64/BlueConicClient.framework/Headers/BlueConicClient-Swift.h</key>
@@ -587,7 +587,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xCb384nv3Kh6OpeeC/N/iveMBZgfqd70P2hOedEun2g=
+			QLtNf/+H3jbZl8AKGk/MTufjxQWytVZwwlhonm1V/48=
 			</data>
 		</dict>
 		<key>tvos-arm64/BlueConicClient.framework/LICENSE</key>
@@ -678,14 +678,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			7CpTTmhDor7dX8Ux6cDtluj1PGGKcXFqftZ66MbGFKM=
+			4NBWOIh2i8ZJWJ2rJ/v8yFdUXJ5XaZqWy4a2QhLSyK8=
 			</data>
 		</dict>
 		<key>tvos-arm64_x86_64-simulator/BlueConicClient.framework/BlueConicClient.podspec</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			82QY+LgQnwUB8a5Eze0vLrIA/gZgei1bQ4sPXiPJhNc=
+			AFjStqO4g/+G7W5KzFKXqLqNYnnC3HDWCHiCwdm+DWg=
 			</data>
 		</dict>
 		<key>tvos-arm64_x86_64-simulator/BlueConicClient.framework/Headers/BlueConicClient-Swift.h</key>
@@ -699,7 +699,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			H85uWQr3MfPNNOVgRL2ds84aQt/CDzvvkxC+EvOIHf0=
+			XfaD+6Iqg8fSnm85T0UL/LX9oNnh4QVBVOZLxIftXvc=
 			</data>
 		</dict>
 		<key>tvos-arm64_x86_64-simulator/BlueConicClient.framework/LICENSE</key>
@@ -783,7 +783,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Wf9+jtJL/olHKVCejB1RVyeSy2zvH5vmpIXDAV2/MK8=
+			Ade9hPsM4hfQPd80zrshl4i/LHn0EetFBPIoDHVVaF8=
 			</data>
 		</dict>
 		<key>tvos-arm64_x86_64-simulator/BlueConicClient.framework/close.png</key>

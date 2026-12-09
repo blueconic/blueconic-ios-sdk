@@ -6,7 +6,7 @@
 	<dict>
 		<key>BlueConicClient.podspec</key>
 		<data>
-		qdUtsgm8eTWetNs50cwHi1qW8eg=
+		MxvXwo+MBnDY5ImdMBvODJ7VBqA=
 		</data>
 		<key>Headers/BlueConicClient-Swift.h</key>
 		<data>
@@ -14,7 +14,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		8uuSxdxg5MLsIFY4I3FMzmbx3rQ=
+		hH0dBeeUmp6MIiqhi70ZfEfKDbo=
 		</data>
 		<key>LICENSE</key>
 		<data>
@@ -38,7 +38,7 @@
 		</data>
 		<key>Modules/BlueConicClient.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		e33ZKH3KhnTEo8Fw0HDEEyJKvGw=
+		v1tYdyBW/4dkumYJ0rSAKPFOBGY=
 		</data>
 		<key>Modules/BlueConicClient.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -58,7 +58,7 @@
 		</data>
 		<key>Modules/BlueConicClient.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		2H3GzBzLLKE1jRFeNCQGV3z1R1w=
+		0+wYWVr1FFrZcBNT6uZr3hHilVU=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -95,7 +95,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			82QY+LgQnwUB8a5Eze0vLrIA/gZgei1bQ4sPXiPJhNc=
+			AFjStqO4g/+G7W5KzFKXqLqNYnnC3HDWCHiCwdm+DWg=
 			</data>
 		</dict>
 		<key>Headers/BlueConicClient-Swift.h</key>
@@ -144,7 +144,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			SswyERs2L2deh7aVBPHh7slDgLI2YVzPN6E3wNlHE+U=
+			5J88/hPGFgF+GR8H7zsyhubSySdxAs/p+RzaLSbxpGE=
 			</data>
 		</dict>
 		<key>Modules/BlueConicClient.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -179,7 +179,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			rgbhsYTmlUmJKZzanEmK8VFYoNlR16bNVLyCaAMJf/s=
+			rk5/VwLcMWkAR/rxtwUqlDi9e8FCqeN7WkMuKrfRN0Y=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
